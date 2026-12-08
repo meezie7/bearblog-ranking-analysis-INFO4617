@@ -58,4 +58,4 @@ The principal feasibility risk was that the public Discovery webpage did not pro
 
 ## AI Tools Disclosure
 
-ChatGPT was used to help refine the research question, troubleshoot code, organize the analysis, and edit project documentation. The data collection, code execution, calculations, and interpretation are documented in the repository.
+ChatGPT was used to help troubleshoot code and organize analyses.
