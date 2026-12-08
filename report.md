@@ -110,4 +110,4 @@ The most defensible conclusion is that the published formula is a strong approxi
 
 ## AI tools disclosure
 
-ChatGPT assisted with research-question refinement, code troubleshooting, analysis organization, and editorial revision. The dataset, collection script, notebook, and reported calculations are included in the project repository for inspection and reproducibility.
+ChatGPT assisted with research-question refinement, code troubleshooting, analyses organization, and editorial revision. 
